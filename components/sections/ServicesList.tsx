@@ -11,14 +11,14 @@ const SERVICES = [
     n: "01",
     title: "Pool Remediation",
     body:
-      "Surface preparation, crack repair, waterproofing, and high-quality coating systems for competition, learn-to-swim, leisure, and recovery pools.",
+      "Surface preparation, crack repair, and high-quality coating systems for competition, learn-to-swim, leisure, recovery pools, splash parks, and spas.",
     image: "/projects/bathurst/06-finished.jpg",
   },
   {
     n: "02",
-    title: "Plant Room Upgrades",
+    title: "Leak Detection",
     body:
-      "Valve replacement, pump and filtration overhauls, pipe-work rectification, and full system commissioning — programmed to keep facilities operational.",
+      "Locating concealed leaks across pool shells, balance tanks, troughs, and pipework — pinpointed and reported so the right repair scope can be programmed.",
     image: "/services/service-2.jpg",
   },
   {
@@ -30,16 +30,16 @@ const SERVICES = [
   },
   {
     n: "04",
-    title: "Structural Repair",
+    title: "Tile, Grout & Concrete Repair",
     body:
-      "Concrete repairs, surge pit remediation, structural rectification, and confined-space remedial works for ageing aquatic infrastructure.",
+      "Replacement of broken or loose tiles, regrouting of pools and surrounds, silicone joint renewal, and targeted concrete repairs to ageing aquatic infrastructure.",
     image: "/projects/castlehill/04-hazmat-entry.jpg",
   },
   {
     n: "05",
-    title: "New Construction",
+    title: "Underwater Repairs",
     body:
-      "End-to-end aquatic facility construction for councils, hotels, schools, and commercial operators — managed in-house from setout to handover.",
+      "In-pool tile and grout repairs delivered without draining the facility — coordinated through our specialist commercial diving partners and supervised on site.",
     image: "/services/service-4.jpg",
   },
   {

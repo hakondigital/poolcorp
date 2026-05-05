@@ -7,7 +7,7 @@ const STEPS = [
     n: "01",
     title: "Site assessment",
     body:
-      "We attend site, listen to operator priorities, and document existing conditions — pool shells, plant rooms, balance tanks, and surrounding infrastructure.",
+      "We attend site, listen to operator priorities, and document existing conditions — pool shells, tiles and grout, balance tanks, troughs, and surrounding infrastructure.",
   },
   {
     n: "02",
@@ -31,7 +31,7 @@ const STEPS = [
     n: "05",
     title: "Commissioning & handover",
     body:
-      "Surfaces reinstated, mechanical systems commissioned, and the facility returned to operation with as-built documentation and warranties handed over.",
+      "Surfaces reinstated, leaks pressure-tested, and the facility returned to operation with as-built documentation and warranties handed over.",
   },
 ];
 

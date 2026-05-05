@@ -21,7 +21,7 @@ export default function ProjectsPage() {
         eyebrow="Projects"
         title="Selected case studies"
         italic="& council partners."
-        intro="A portfolio of delivered aquatic projects for councils, educational institutions, and commercial operators. Every job completed safely, on programme, and to standard."
+        intro="A portfolio of delivered repair and remediation projects for aquatic centres, councils, gyms, and health facilities. Every job completed safely, on programme, and to standard."
         meta={[
           { label: "Case studies", value: String(CASE_STUDIES.length) },
           { label: "Partners", value: "40+ councils" },

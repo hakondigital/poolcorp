@@ -9,7 +9,7 @@ import { Hammer, Clock, ShieldCheck, MessageSquare, HeartHandshake, Users } from
 export const metadata: Metadata = {
   title: "About — POOLCORP",
   description:
-    "Sydney-based specialist contractor delivering remediation, plant room upgrades, waterproofing, structural repair, and new construction for aquatic facilities.",
+    "Sydney-based specialist contractor delivering pool repair and remediation — leak detection, waterproofing, tile and grout repair, and underwater works for aquatic centres, gyms, and health facilities.",
 };
 
 const VALUES = [
@@ -32,7 +32,7 @@ const VALUES = [
     title: "Safety",
     icon: ShieldCheck,
     body:
-      "SafeWork-compliant systems, trained confined-space crews, and supervisor sign-off across every shift.",
+      "SafeWork-compliant systems, confined-space and working-at-heights certified crews, and supervisor sign-off across every shift.",
   },
   {
     n: "04",
@@ -64,8 +64,8 @@ export default function AboutPage() {
         index="02"
         eyebrow="About Poolcorp"
         title="A specialist contractor for"
-        italic="aquatic facility delivery."
-        intro="Founded over fifteen years ago and led by Director Gabriel Gallo, Poolcorp has grown into a trusted specialist for councils, aquatic centres, hotels, schools, and commercial operators across NSW and interstate."
+        italic="commercial pool repair & remediation."
+        intro="Founded over fifteen years ago and led by Director Gabriel Gallo, Poolcorp has grown into a trusted repair and remediation specialist for aquatic centres, gyms, health facilities, splash parks, councils, hotels, and schools across NSW and interstate."
         meta={[
           { label: "Founded", value: "2009" },
           { label: "Director", value: "Gabriel Gallo" },
@@ -97,31 +97,34 @@ export default function AboutPage() {
             </Reveal>
             <Reveal delay={0.05}>
               <h2 className="mt-4 text-3xl font-bold leading-[1.1] tracking-tight text-slate-900 md:text-5xl">
-                Remedial works that are programmed, documented, and built to last
-                — from regional council pools to Olympic-scale plant rooms.
+                Remedial works that are programmed, documented, and built to
+                last — from regional council pools to Olympic-scale aquatic
+                centres.
               </h2>
             </Reveal>
             <Reveal delay={0.1} className="mt-8 space-y-5 text-base text-slate-700 md:text-lg">
               <p>
                 Poolcorp was established by Director Gabriel Gallo with a focus
-                on remedial pool construction, waterproofing, and mechanical
-                upgrades for operational aquatic facilities. Over fifteen
-                years, the business has expanded into structural repair, plant
-                room overhauls, and full-scope new-build construction.
+                on remedial pool construction, waterproofing, and tile and grout
+                repair for operational aquatic facilities. Over fifteen years,
+                the business has expanded into leak detection, concrete repair,
+                and underwater works delivered through specialist commercial
+                diving partners.
               </p>
               <p>
-                We work primarily for councils, aquatic centre operators,
-                schools, hotels, and commercial pool facilities — many of which
-                we&apos;ve returned to year after year. Our advantage is a
-                directly-employed crew, a culture of safety and detail, and a
-                planning approach built around minimising disruption to the
-                end-users of every facility we attend.
+                We work primarily across aquatic centres, gyms, health
+                facilities, splash parks, saunas, balance tanks, hotels,
+                schools, and commercial pool facilities — many of which we&apos;ve
+                returned to year after year. Our advantage is a directly-employed
+                crew, a culture of safety and detail, and a planning approach
+                built around minimising disruption to the end-users of every
+                facility we attend.
               </p>
               <p>
                 Although Poolcorp is based in Sydney, we regularly undertake
                 projects in regional areas and interstate, providing the same
-                high standard of remedial pool construction and resurfacing
-                services wherever the job takes us.
+                high standard of remedial pool repair, waterproofing, and
+                resurfacing services wherever the job takes us.
               </p>
             </Reveal>
           </div>
@@ -164,8 +167,8 @@ export default function AboutPage() {
             <Reveal delay={0.1} className="lg:col-span-5 lg:pl-8">
               <p className="text-base text-slate-600">
                 Six principles that shape how we plan, programme, and deliver
-                every project — from a one-day repaint to a multi-month plant
-                overhaul.
+                every project — from a one-day tile repair to a multi-week
+                pool remediation.
               </p>
             </Reveal>
           </div>

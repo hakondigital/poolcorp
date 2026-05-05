@@ -14,13 +14,13 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "POOLCORP — Commercial Pool Remediation & Construction, Sydney NSW",
+  title: "POOLCORP — Commercial Pool Repair & Remediation, Sydney NSW",
   description:
-    "POOLCORP delivers pool remediation, plant room upgrades, waterproofing, and new construction for aquatic centres, councils, schools, and commercial facilities across NSW.",
+    "POOLCORP delivers pool repair and remediation — leak detection, waterproofing, tile and grout repair, and underwater works for aquatic centres, gyms, health facilities, splash parks, and councils across NSW.",
   openGraph: {
-    title: "POOLCORP — Commercial Pool Remediation & Construction",
+    title: "POOLCORP — Commercial Pool Repair & Remediation",
     description:
-      "Trusted by councils and aquatic centres across NSW for remediation, waterproofing, and plant upgrades.",
+      "Trusted by aquatic centres, councils, and health facilities across NSW for repair, leak detection, waterproofing, and tile and grout works.",
     type: "website",
   },
 };
