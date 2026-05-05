@@ -10,8 +10,10 @@ export function Footer() {
           <div className="lg:col-span-5">
             <Logo variant="light" />
             <p className="mt-5 max-w-md text-base text-slate-400">
-              Specialist remedial pool construction, plant room upgrades, and
-              new-build aquatic facility delivery across NSW &amp; interstate.
+              Commercial pool repair &amp; remediation specialists — leak
+              detection, waterproofing, tile and grout repair, and underwater
+              works for aquatic centres, gyms, and health facilities across NSW
+              &amp; interstate.
             </p>
             <Link
               href="/contact"
@@ -45,6 +47,12 @@ export function Footer() {
                   <Phone className="h-4 w-4" />
                 </span>
                 (02) 9876 5432
+              </a>
+              <a href="mailto:sales@poolcorp.com.au" className="flex items-center gap-3 text-slate-300 hover:text-white">
+                <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-700">
+                  <Mail className="h-4 w-4" />
+                </span>
+                sales@poolcorp.com.au
               </a>
               <a href="mailto:info@poolcorp.com.au" className="flex items-center gap-3 text-slate-300 hover:text-white">
                 <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-700">

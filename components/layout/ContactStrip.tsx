@@ -50,6 +50,12 @@ export function ContactStrip() {
               </span>
               <span>(02) 9876 5432</span>
             </a>
+            <a href="mailto:sales@poolcorp.com.au" className="group flex items-center gap-3 text-white/90 hover:text-white">
+              <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/30 transition group-hover:bg-white/15">
+                <Mail className="h-4 w-4" />
+              </span>
+              <span>sales@poolcorp.com.au</span>
+            </a>
             <a href="mailto:info@poolcorp.com.au" className="group flex items-center gap-3 text-white/90 hover:text-white">
               <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/30 transition group-hover:bg-white/15">
                 <Mail className="h-4 w-4" />

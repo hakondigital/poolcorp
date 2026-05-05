@@ -38,15 +38,16 @@ export function IntroBlock() {
           </Reveal>
           <Reveal delay={0.05}>
             <h2 className="mt-4 text-3xl font-bold leading-[1.1] tracking-tight text-slate-900 md:text-5xl">
-              Remediation specialists trusted by councils across NSW.
+              Repair &amp; remediation specialists for aquatic facilities.
             </h2>
           </Reveal>
           <Reveal delay={0.1}>
             <p className="mt-6 max-w-xl text-base text-slate-600 md:text-lg">
-              POOLCORP are professional swimming pool contractors offering expert
-              service in all aspects of aquatic remedial building works. We
-              specialise in comprehensive pool remediation — tailored solutions,
-              documented end-to-end, delivered safely.
+              POOLCORP are commercial pool contractors specialising in repair
+              and remediation across aquatic centres, gyms, health facilities,
+              splash parks, saunas, and balance tanks. Tile replacement,
+              regrouting, leak detection, waterproofing, and underwater repairs
+              — documented end-to-end and delivered safely.
             </p>
           </Reveal>
 
@@ -58,7 +59,7 @@ export function IntroBlock() {
               <Pillar
                 icon={<Award className="h-5 w-5" />}
                 title="Licensed & accredited"
-                body="NSW Fair Trading licensed, ISO 9001, SafeWork NSW compliant."
+                body="NSW Fair Trading licensed, confined-space and working-at-heights certified, SafeWork NSW compliant."
               />
             </StaggerItem>
             <StaggerItem>

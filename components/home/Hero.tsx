@@ -7,10 +7,10 @@ import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
 
 const CAPABILITIES = [
   ["01", "Pool shell remediation"],
-  ["02", "Plant room upgrades"],
+  ["02", "Leak detection"],
   ["03", "Waterproofing systems"],
-  ["04", "Structural repair"],
-  ["05", "New construction"],
+  ["04", "Tile, grout & concrete repair"],
+  ["05", "Underwater repairs"],
 ] as const;
 
 export function Hero() {
@@ -47,16 +47,17 @@ export function Hero() {
             Commercial pool
             <br />
             <span className="bg-gradient-to-r from-brand-200 via-accent-300 to-brand-200 bg-clip-text text-transparent">
-              remediation
+              repair
             </span>{" "}
             &amp;
             <br />
-            construction.
+            remediation.
           </h1>
 
           <p className="mt-7 max-w-xl text-lg text-white/80 md:text-xl">
-            Specialist contractors for aquatic centres, councils, hotels, and
-            schools across NSW. Detailed scopes. Photographic records. On
+            Specialist remedial contractors for aquatic centres, gyms, health
+            facilities, splash parks, and councils across NSW. Tile and grout
+            repair, leak detection, waterproofing, and resurfacing — on
             programme, every job.
           </p>
 

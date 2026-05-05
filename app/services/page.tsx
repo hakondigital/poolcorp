@@ -7,7 +7,7 @@ import { ContactStrip } from "@/components/layout/ContactStrip";
 export const metadata: Metadata = {
   title: "Services — POOLCORP",
   description:
-    "Pool remediation, plant room mechanical upgrades, waterproofing, structural repair, new construction, and resurfacing for aquatic facilities across NSW.",
+    "Pool remediation, leak detection, waterproofing, tile and grout repair, underwater repairs, and resurfacing for aquatic centres, gyms, and health facilities across NSW.",
 };
 
 export default function ServicesPage() {
@@ -16,9 +16,9 @@ export default function ServicesPage() {
       <PageHero
         index="03"
         eyebrow="Services"
-        title="Specialist services for"
+        title="Repair & remediation for"
         italic="aquatic facilities of every scale."
-        intro="Six core service areas — engineered, programmed, and delivered by directly-employed crews. Detailed scopes, photographic records, and supervisor sign-off across every shift."
+        intro="Six core service areas covering pool remediation, leak detection, waterproofing, tile and grout repair, underwater repairs, and resurfacing — programmed and delivered by directly-employed crews with detailed scopes and photographic records."
         meta={[
           { label: "Crew", value: "Directly employed" },
           { label: "Working hours", value: "Day · Night · Weekend" },

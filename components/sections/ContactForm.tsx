@@ -10,6 +10,8 @@ const ACCREDITATIONS = [
   "SPASA Member — Swimming Pool & Spa Association",
   "ISO 9001 Quality Management Certified",
   "SafeWork NSW — Construction White Card",
+  "Confined Space Entry — Certificate of Competency",
+  "Working at Heights — Certificate of Competency",
 ];
 
 export function ContactForm() {
@@ -26,8 +28,8 @@ export function ContactForm() {
             Request a project consultation.
           </h2>
           <p className="mt-4 max-w-md text-base text-slate-700">
-            Whether you&apos;re planning a new aquatic facility, require plant
-            room remediation, or need structural repairs to an existing pool,
+            Whether you&apos;re chasing a leak, planning tile and grout repairs,
+            scoping underwater works, or programming a full pool remediation,
             our team is ready to provide expert advice and a detailed scope of
             works.
           </p>
@@ -35,6 +37,9 @@ export function ContactForm() {
           <div className="mt-8 space-y-3 text-sm">
             <a href="tel:+61298765432" className="group flex items-center gap-3 text-slate-800 hover:text-brand">
               <Phone className="h-4 w-4 text-slate-500 transition-transform duration-300 group-hover:rotate-12 group-hover:text-brand" /> (02) 9876 5432
+            </a>
+            <a href="mailto:sales@poolcorp.com.au" className="group flex items-center gap-3 text-slate-800 hover:text-brand">
+              <Mail className="h-4 w-4 text-slate-500 transition-colors group-hover:text-brand" /> sales@poolcorp.com.au
             </a>
             <a href="mailto:info@poolcorp.com.au" className="group flex items-center gap-3 text-slate-800 hover:text-brand">
               <Mail className="h-4 w-4 text-slate-500 transition-colors group-hover:text-brand" /> info@poolcorp.com.au
@@ -137,10 +142,10 @@ export function ContactForm() {
                   options={[
                     "Select…",
                     "Pool shell remediation",
-                    "Plant room mechanical upgrade",
+                    "Leak detection",
                     "Waterproofing — balance tank / troughs",
-                    "Structural / concrete repair",
-                    "New facility construction",
+                    "Tile, grout & concrete repair",
+                    "Underwater repairs (no-drain)",
                     "Resurfacing & repaint",
                     "Other / multiple",
                   ]}
