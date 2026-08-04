@@ -60,10 +60,10 @@ export function Navbar() {
 
         <div className="flex items-center gap-3">
           <a
-            href="tel:+61298765432"
+            href="tel:+61401555575"
             className="hidden md:inline-flex items-center gap-2 text-sm text-slate-700 hover:text-brand"
           >
-            <Phone className="h-4 w-4" /> (02) 9876 5432
+            <Phone className="h-4 w-4" /> 0401 555 575
           </a>
           <Link
             href="/contact"

@@ -35,8 +35,8 @@ export function ContactForm() {
           </p>
 
           <div className="mt-8 space-y-3 text-sm">
-            <a href="tel:+61298765432" className="group flex items-center gap-3 text-slate-800 hover:text-brand">
-              <Phone className="h-4 w-4 text-slate-500 transition-transform duration-300 group-hover:rotate-12 group-hover:text-brand" /> (02) 9876 5432
+            <a href="tel:+61401555575" className="group flex items-center gap-3 text-slate-800 hover:text-brand">
+              <Phone className="h-4 w-4 text-slate-500 transition-transform duration-300 group-hover:rotate-12 group-hover:text-brand" /> 0401 555 575
             </a>
             <a href="mailto:sales@poolcorp.com.au" className="group flex items-center gap-3 text-slate-800 hover:text-brand">
               <Mail className="h-4 w-4 text-slate-500 transition-colors group-hover:text-brand" /> sales@poolcorp.com.au

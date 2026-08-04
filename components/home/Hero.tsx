@@ -71,7 +71,7 @@ export function Hero() {
               <ArrowRight className="relative h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
             </Link>
             <a
-              href="tel:+61298765432"
+              href="tel:+61401555575"
               className="group inline-flex items-center gap-2.5 text-sm text-white/90 hover:text-white"
             >
               <span className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/30 transition group-hover:border-white">
@@ -81,7 +81,7 @@ export function Hero() {
                 <span className="block text-xs uppercase tracking-wide text-white/55">
                   Call us
                 </span>
-                <span className="font-semibold">(02) 9876 5432</span>
+                <span className="font-semibold">0401 555 575</span>
               </span>
             </a>
           </div>

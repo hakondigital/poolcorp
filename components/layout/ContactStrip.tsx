@@ -44,11 +44,11 @@ export function ContactStrip() {
             <ArrowRight className="relative h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
           </Link>
           <div className="mt-6 space-y-3 text-sm">
-            <a href="tel:+61298765432" className="group flex items-center gap-3 text-white/90 hover:text-white">
+            <a href="tel:+61401555575" className="group flex items-center gap-3 text-white/90 hover:text-white">
               <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/30 transition group-hover:bg-white/15">
                 <Phone className="h-4 w-4" />
               </span>
-              <span>(02) 9876 5432</span>
+              <span>0401 555 575</span>
             </a>
             <a href="mailto:sales@poolcorp.com.au" className="group flex items-center gap-3 text-white/90 hover:text-white">
               <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/30 transition group-hover:bg-white/15">

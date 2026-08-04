@@ -18,7 +18,7 @@ export default function ContactPage() {
         italic="your facility."
         intro="Whether you're chasing a leak, planning tile and grout repairs, or scoping a full pool remediation, our team is ready to provide expert advice and a detailed scope of works."
         meta={[
-          { label: "Phone", value: "(02) 9876 5432" },
+          { label: "Phone", value: "0401 555 575" },
           { label: "Sales", value: "sales@poolcorp.com.au" },
           { label: "General", value: "info@poolcorp.com.au" },
           { label: "Response", value: "Within 1 business day" },

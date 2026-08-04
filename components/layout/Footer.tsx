@@ -42,11 +42,11 @@ export function Footer() {
               Contact
             </div>
             <div className="mt-5 space-y-3 text-sm">
-              <a href="tel:+61298765432" className="flex items-center gap-3 text-slate-300 hover:text-white">
+              <a href="tel:+61401555575" className="flex items-center gap-3 text-slate-300 hover:text-white">
                 <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-700">
                   <Phone className="h-4 w-4" />
                 </span>
-                (02) 9876 5432
+                0401 555 575
               </a>
               <a href="mailto:sales@poolcorp.com.au" className="flex items-center gap-3 text-slate-300 hover:text-white">
                 <span className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-700">
