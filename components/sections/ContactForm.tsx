@@ -129,7 +129,7 @@ export function ContactForm() {
                     name="email"
                     placeholder="you@organisation.com.au"
                   />
-                  <Field label="Phone" type="tel" name="phone" placeholder="(02) XXXX XXXX" />
+                  <Field label="Phone" type="tel" name="phone" placeholder="04XX XXX XXX" />
                 </div>
                 <Field
                   label="Project location / facility"
